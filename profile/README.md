@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://cdn.orchata.ai/img/orchata-logo-light.svg#gh-light-mode-only" alt="Orchata AI" width="300" />
-  <img src="https://cdn.orchata.ai/img/orchata-logo-dark.svg#gh-dark-mode-only" alt="Orchata AI" width="300" />
+  <img src="../public/orchata-logo-light.svg#gh-light-mode-only" alt="Orchata AI" width="300" />
+  <img src="../public/orchata-logo-dark.svg#gh-dark-mode-only" alt="Orchata AI" width="300" />
 </div>
 
 <div align="center">
